@@ -5,6 +5,14 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    '6b71869a8374b610d198bb96feaad3ac': {
+                        table: 'sc_catalog'
+                        id: '6b71869a8374b610d198bb96feaad3ac'
+                    }
+                    '80328a1283b4b610d198bb96feaad370': {
+                        table: 'sc_catalog_view_mtom'
+                        id: '80328a1283b4b610d198bb96feaad370'
+                    }
                     bom_json: {
                         table: 'sys_module'
                         id: '433da8a7de0043bf890c956e217ddf7c'
@@ -120,10 +128,12 @@ declare global {
                     'x_1803899_gift_reg/main': {
                         table: 'sys_ux_lib_asset'
                         id: '43111851908c4ba0a8a9fcf801319231'
+                        deleted: true
                     }
                     'x_1803899_gift_reg/main.js.map': {
                         table: 'sys_ux_lib_asset'
                         id: '09e564645bed4b12ba104cb5995dc37e'
+                        deleted: true
                     }
                 }
                 composite: [

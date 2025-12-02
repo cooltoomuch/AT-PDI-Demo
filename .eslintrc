@@ -7,5 +7,6 @@
     "sourceType": "module"
   },
   "plugins": ["n","@servicenow/sdk-app-plugin"],
-  "extends": ["plugin:@servicenow/sdk-app-plugin/recommended"]
+  "extends": ["plugin:@servicenow/sdk-app-plugin/recommended"],
+   "plugin":["sample"]
 }
