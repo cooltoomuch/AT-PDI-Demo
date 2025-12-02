@@ -1,0 +1,6 @@
+{
+  "scope": "x_1803899_gift_reg",
+  "scopeId": "601d745e83747610d198bb96feaad325",
+  "name": "Gift Registration Application for complaince and Audit",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
