@@ -5,17 +5,125 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    '220b529e83f8b610d198bb96feaad3cf': {
+                        table: 'fx_price'
+                        id: '220b529e83f8b610d198bb96feaad3cf'
+                    }
+                    '25fa5aee83f0ba10d198bb96feaad3e4': {
+                        table: 'item_option_new'
+                        id: '25fa5aee83f0ba10d198bb96feaad3e4'
+                    }
+                    '262b5e6e8334ba10d198bb96feaad3b1': {
+                        table: 'fx_price'
+                        id: '262b5e6e8334ba10d198bb96feaad3b1'
+                    }
+                    '2a0b529e83f8b610d198bb96feaad3cc': {
+                        table: 'item_option_new'
+                        id: '2a0b529e83f8b610d198bb96feaad3cc'
+                    }
+                    '2e0b1e9e83b4b610d198bb96feaad327': {
+                        table: 'item_option_new'
+                        id: '2e0b1e9e83b4b610d198bb96feaad327'
+                    }
+                    '2e0b529e83f8b610d198bb96feaad3c2': {
+                        table: 'fx_price'
+                        id: '2e0b529e83f8b610d198bb96feaad3c2'
+                    }
+                    '2e0b529e83f8b610d198bb96feaad3c8': {
+                        table: 'fx_price'
+                        id: '2e0b529e83f8b610d198bb96feaad3c8'
+                    }
+                    '313a9a9a83f8b610d198bb96feaad39a': {
+                        table: 'fx_price'
+                        id: '313a9a9a83f8b610d198bb96feaad39a'
+                    }
+                    '317b52ae8334ba10d198bb96feaad327': {
+                        table: 'item_option_new'
+                        id: '317b52ae8334ba10d198bb96feaad327'
+                    }
+                    '336b5eae8334ba10d198bb96feaad32d': {
+                        table: 'fx_price'
+                        id: '336b5eae8334ba10d198bb96feaad32d'
+                    }
+                    '353a9a9a83f8b610d198bb96feaad398': {
+                        table: 'sc_cat_item_user_criteria_no_mtom'
+                        id: '353a9a9a83f8b610d198bb96feaad398'
+                    }
+                    '3f8b56ee8334ba10d198bb96feaad312': {
+                        table: 'fx_price'
+                        id: '3f8b56ee8334ba10d198bb96feaad312'
+                    }
+                    '4e3a9a9a83f8b610d198bb96feaad39d': {
+                        table: 'sc_cat_item_catalog'
+                        id: '4e3a9a9a83f8b610d198bb96feaad39d'
+                    }
+                    '660b529e83f8b610d198bb96feaad3c3': {
+                        table: 'fx_price'
+                        id: '660b529e83f8b610d198bb96feaad3c3'
+                    }
+                    '660b529e83f8b610d198bb96feaad3c9': {
+                        table: 'fx_price'
+                        id: '660b529e83f8b610d198bb96feaad3c9'
+                    }
+                    '66eade2e8334ba10d198bb96feaad346': {
+                        table: 'fx_price'
+                        id: '66eade2e8334ba10d198bb96feaad346'
+                    }
                     '6b71869a8374b610d198bb96feaad3ac': {
                         table: 'sc_catalog'
                         id: '6b71869a8374b610d198bb96feaad3ac'
+                    }
+                    '6e0b529e83f8b610d198bb96feaad3c6': {
+                        table: 'item_option_new'
+                        id: '6e0b529e83f8b610d198bb96feaad3c6'
+                    }
+                    '7949d2d683f8b610d198bb96feaad363': {
+                        table: 'sc_cat_item'
+                        id: '7949d2d683f8b610d198bb96feaad363'
+                    }
+                    '7fd892268334ba10d198bb96feaad348': {
+                        table: 'item_option_new'
+                        id: '7fd892268334ba10d198bb96feaad348'
                     }
                     '80328a1283b4b610d198bb96feaad370': {
                         table: 'sc_catalog_view_mtom'
                         id: '80328a1283b4b610d198bb96feaad370'
                     }
+                    '85ebd6228374ba10d198bb96feaad361': {
+                        table: 'catalog_script_client'
+                        id: '85ebd6228374ba10d198bb96feaad361'
+                    }
+                    a22b5e6e8334ba10d198bb96feaad3b2: {
+                        table: 'fx_price'
+                        id: 'a22b5e6e8334ba10d198bb96feaad3b2'
+                    }
+                    aaeade2e8334ba10d198bb96feaad344: {
+                        table: 'fx_price'
+                        id: 'aaeade2e8334ba10d198bb96feaad344'
+                    }
+                    b36b5eae8334ba10d198bb96feaad32c: {
+                        table: 'fx_price'
+                        id: 'b36b5eae8334ba10d198bb96feaad32c'
+                    }
+                    b53a9a9a83f8b610d198bb96feaad39b: {
+                        table: 'fx_price'
+                        id: 'b53a9a9a83f8b610d198bb96feaad39b'
+                    }
+                    bb8b56ee8334ba10d198bb96feaad313: {
+                        table: 'fx_price'
+                        id: 'bb8b56ee8334ba10d198bb96feaad313'
+                    }
                     bom_json: {
                         table: 'sys_module'
                         id: '433da8a7de0043bf890c956e217ddf7c'
+                    }
+                    e60b529e83f8b610d198bb96feaad3ce: {
+                        table: 'fx_price'
+                        id: 'e60b529e83f8b610d198bb96feaad3ce'
+                    }
+                    eb2b92268334ba10d198bb96feaad34c: {
+                        table: 'item_option_new'
+                        id: 'eb2b92268334ba10d198bb96feaad34c'
                     }
                     gift_acl_01: {
                         table: 'sys_security_acl'
